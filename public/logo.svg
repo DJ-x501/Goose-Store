@@ -1,0 +1,16 @@
+<svg width="200" height="200" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Background circle in bright lime -->
+  <circle cx="100" cy="100" r="80" fill="#C7EA46" />
+  <!-- Yellow triangle -->
+  <polygon points="100,20 140,150 60,150" fill="#FFEB3B" />
+  <!-- Pink abstract shape -->
+  <ellipse cx="130" cy="100" rx="40" ry="60" fill="#FF4081" opacity="0.8" />
+  <!-- Purple shape with gradient -->
+  <defs>
+    <linearGradient id="gradPurple" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#9C27B0;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#673AB7;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <path d="M50 120 Q100 180 150 120 T50 120" fill="url(#gradPurple)" opacity="0.9" />
+</svg>

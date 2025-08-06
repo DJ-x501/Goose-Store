@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap');
+@import "tailwindcss";
+
+
+*{
+  font-family: "Nunito Sans", sans-serif;
+}
+
+@theme{
+  --color-primary:white;
+  --color-buttons:#F472B6;
+  --color-buttonsSecond:#FACC15;
+  --color-secondary:#8B5CF6;
+  --color-feature:#84CC16;
+  --color-text:black;
+}
+
+.background{
+  background-image: url('./assets/hero.jpg');
+  object-position: center;
+  background-repeat: no-repeat;  
+}
+@keyframes slideDown {
+  0% {
+    transform: translateY(-100%);
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.animate-slideDown {
+  animation: slideDown 0.3s ease forwards;
+}

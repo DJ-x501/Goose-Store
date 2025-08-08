@@ -3,7 +3,7 @@ import React from 'react'
 const HeroSection = () => {
   return (
     <>
-        <div className="bg-gray-200 background bg-cover h-128 relative">
+        <div className="bg-gray-200 background bg-cover h-128 relative loading-lazy">
             <div className="flex items-center sm:px-48 px-4 sm:py-12 py-4 relative bg-[rgba(64,64,64,0.7)] h-full">
 
                 {/* text section */}

@@ -20,7 +20,7 @@ const Header = () => {
 
             <div className="flex items-center justify-between w-full py-2 px-4">
 
-                <div className="text-3xl text-white font-extrabold hover:scale-110 transition duration-300 cursor-pointer">
+                <div className="text-3xl lazy-container transition text-white font-extrabold hover:scale-110  duration-300 cursor-pointer">
                     <img src={logo} alt='' className='w-[40px]'/>
                 </div>
 
